@@ -21,7 +21,7 @@
 | **Modalidad** | Grupal (3 integrantes) |
 | **Integrantes** | 1. Alexis Efrain Merino Moya<br>2. Lilia Lucely Maya Enriquez<br>3. Cristian Paul Calva Abad |
 | **Fecha de elaboración** | 18 de diciembre de 2026 |
-| **Repositorio del proyecto** | `2627-SI-Merino-Alexis` |
+| **Repositorio del proyecto** | `2627-SI-Cristian-Calva` |
 
 > **Declaración ética y de resguardo:** Este informe es exclusivamente documental. No se realizaron escaneos, pruebas activas ni accesos no autorizados sobre sistemas reales. No se incluyen contraseñas, datos personales, información reservada, RUC, nombres de funcionarios ni diagramas internos de una organización real.
 

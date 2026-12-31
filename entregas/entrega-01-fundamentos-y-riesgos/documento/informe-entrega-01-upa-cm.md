@@ -16,7 +16,7 @@
 | **Duración total de la guía** | 32 horas *(avance incremental — Bloque 1)* |
 | **Tipo de práctica** | Prácticas experimentales de escritorio (documental y modelado) |
 | **Fecha de elaboración** | 18 de diciembre de 2026 |
-| **Repositorio** | `2627-SI-Merino-Alexis` |
+| **Repositorio** | `2627-SI-Cristian-Calva` |
 
 ---
 
