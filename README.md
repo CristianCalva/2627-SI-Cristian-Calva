@@ -1,4 +1,4 @@
-# 2627-SI-Merino-Alexis — Guía de Prácticas #01 (Seguridad Informática)
+# 2627-SI-Cristian-Calva — Guía de Prácticas #01 (Seguridad Informática)
 
 Repositorio para la planificación, documentación, evidencias y entregables de la **Guía de Prácticas #01** de la asignatura **Seguridad Informática** (`UEA-L-UFPTI-015`) de la **Universidad Estatal Amazónica (UEA)**.
 
@@ -206,7 +206,7 @@ El proyecto se organiza en **4 entregas incrementales** dentro de [`entregas/`](
 ## 8. Estructura actual del repositorio
 
 ```text
-2627-SI-Merino-Alexis/
+2627-SI-Cristian-Calva/
 ├── .agents/
 │   ├── rules/
 │   │   └── graphify.md                       # Regla de consulta al grafo de conocimiento
